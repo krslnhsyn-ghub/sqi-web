@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sqi.com.tr/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sqi.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://sqi.com.tr/de/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sqi.com.tr/nl/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sqi.com.tr/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sqi.com.tr/" />
+  </url>
+  <url>
+    <loc>https://sqi.com.tr/de/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sqi.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://sqi.com.tr/de/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sqi.com.tr/nl/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sqi.com.tr/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sqi.com.tr/" />
+  </url>
+  <url>
+    <loc>https://sqi.com.tr/nl/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sqi.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://sqi.com.tr/de/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sqi.com.tr/nl/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sqi.com.tr/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sqi.com.tr/" />
+  </url>
+  <url>
+    <loc>https://sqi.com.tr/tr/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sqi.com.tr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://sqi.com.tr/de/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sqi.com.tr/nl/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sqi.com.tr/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sqi.com.tr/" />
+  </url>
+</urlset>

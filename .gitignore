@@ -1,0 +1,8 @@
+# Local backups and working files
+WEB_backup_*/
+afis/
+.claude/settings.local.json
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
